@@ -1,0 +1,6 @@
+images/
+videos/
+_pycache
+*.pt
+*.weights
+*.mp4
